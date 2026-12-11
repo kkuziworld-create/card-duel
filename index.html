@@ -37,6 +37,7 @@
   <li><strong>게임 기록:</strong> 보유 라이프, 승·무·패 수, 최근 20경기 결과(결과, 상대의 게임 이름, 라이프 변동), 계정을 만든 시각</li>
   <li><strong>경기 내용:</strong> 경기마다 낸 카드와 진행 과정, 결과</li>
   <li><strong>광고 회복 기록:</strong> 날짜별 광고 회복 횟수</li>
+  <li><strong>구글 계정 (연결한 경우만):</strong> 이용자가 직접 「구글 계정 연결」을 누르면 구글 계정의 이메일 주소와 고유 식별자가 계정에 연결됩니다. 앱을 다시 설치하거나 기기를 바꿨을 때 기록을 이어 주는 데에만 쓰며, 다른 이용자에게 보이지 않습니다. 연결은 선택이며, 연결하지 않아도 게임을 할 수 있습니다.</li>
   <li><strong>접속 기록:</strong> 서버에 접속할 때 IP 주소, 접속 시각, 기기와 앱 정보가 서버 운영과 부정 이용 방지를 위해 기록될 수 있습니다.</li>
 </ul>
 <p>기기 안에는 소리 설정과 로그인 상태를 유지하기 위한 정보만 저장됩니다.</p>
@@ -45,6 +46,7 @@
 <ul>
   <li>상대를 찾아 경기를 진행하고 승패를 판정하기</li>
   <li>보유 라이프와 전적을 저장하고 랭킹을 보여주기</li>
+  <li>구글 계정을 연결한 이용자의 기록을 다른 기기에서 이어 주기</li>
   <li>광고 회복 횟수를 하루 한도에 맞게 관리하기</li>
   <li>조작과 부정 이용을 막고 서버 오류를 해결하기</li>
 </ul>
@@ -54,7 +56,7 @@
 
 <h2>4. 처리를 맡기는 곳과 서버 위치</h2>
 <ul>
-  <li><strong>Google Firebase / Google Cloud:</strong> 계정 생성, 데이터 저장, 서버 실행을 맡습니다. 데이터는 대한민국 서울 지역(asia-northeast3)의 서버에 저장됩니다. <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호 안내</a></li>
+  <li><strong>Google Firebase / Google Cloud:</strong> 계정 생성과 구글 계정 연결, 데이터 저장, 서버 실행을 맡습니다. 데이터는 대한민국 서울 지역(asia-northeast3)의 서버에 저장됩니다. <a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호 안내</a></li>
   <li><strong>Google AdMob:</strong> 아래 5항의 광고를 제공합니다.</li>
 </ul>
 <p>운영자는 이용자의 정보를 팔지 않으며, 위 서비스 외에 다른 곳에 제공하지 않습니다. 다만 법령에 따라 요청이 있는 경우는 예외입니다.</p>
@@ -84,7 +86,7 @@
 <ul>
   <li>서버의 계정 정보와 게임 기록은 계정이 있는 동안 보관합니다.</li>
   <li>앱을 삭제해도 서버의 기록은 바로 지워지지 않습니다. 익명 계정이라 앱을 지우면 그 계정에 다시 들어갈 수 없게 됩니다.</li>
-  <li><strong>게임 안에서 바로 삭제:</strong> 로비의 <strong>전적 → 계정 삭제</strong>를 누르면 계정, 게임 기록, 랭킹 정보가 즉시 지워지고, 상대방의 기록에 남은 경기에서는 내 이름이 "탈퇴한 이용자"로 바뀝니다. 진행 중인 경기가 있으면 끝난 뒤에 삭제할 수 있습니다.</li>
+  <li><strong>게임 안에서 바로 삭제:</strong> 로비의 <strong>전적 → 계정 삭제</strong>를 누르면 계정(연결한 구글 계정 정보 포함), 게임 기록, 랭킹 정보가 즉시 지워지고, 상대방의 기록에 남은 경기에서는 내 이름이 "탈퇴한 이용자"로 바뀝니다. 진행 중인 경기가 있으면 끝난 뒤에 삭제할 수 있습니다.</li>
   <li><strong>이메일로 요청:</strong> 앱을 지웠거나 게임 안에서 삭제할 수 없다면 아래 이메일로 게임에 표시되던 <strong>게임 이름</strong>을 알려 주세요. 확인 후 30일 안에 같은 방법으로 삭제합니다.</li>
   <li>접속 기록은 서버 운영에 필요한 기간 동안만 보관되고 자동으로 지워집니다.</li>
   <li>Google이 수집한 광고 관련 정보의 보관과 삭제는 Google의 개인정보처리방침을 따릅니다.</li>
@@ -120,6 +122,7 @@
   <li><strong>Game record:</strong> life balance, numbers of wins, draws and losses, your last 20 results (result, opponent's player name, life change), and when the account was created</li>
   <li><strong>Match content:</strong> the cards played in each match, how it went and its result</li>
   <li><strong>Ad reward record:</strong> how many ad rewards you used each day</li>
+  <li><strong>Google account (only if you link one):</strong> when you tap 「구글 계정 연결」 (Link Google account), your Google account's email address and unique identifier are linked to your account. They are used only to bring your record back after reinstalling or on a new device, and are not shown to other players. Linking is optional; you can play without it.</li>
   <li><strong>Connection logs:</strong> when you connect, your IP address, the time and device and app details may be logged to run the server and prevent abuse.</li>
 </ul>
 <p>Only your sound setting and the information that keeps you signed in are stored on your device.</p>
@@ -128,6 +131,7 @@
 <ul>
   <li>To find opponents, run matches and decide results</li>
   <li>To keep your life balance and record and to show the ranking</li>
+  <li>To bring back the record of players who linked a Google account on another device</li>
   <li>To keep ad rewards within the daily limit</li>
   <li>To prevent cheating and abuse and to fix server problems</li>
 </ul>
@@ -137,7 +141,7 @@
 
 <h2>4. Service providers and server location</h2>
 <ul>
-  <li><strong>Google Firebase / Google Cloud:</strong> creates accounts, stores data and runs the server. Data is stored on servers in the Seoul region of South Korea (asia-northeast3). <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
+  <li><strong>Google Firebase / Google Cloud:</strong> creates accounts, links Google accounts, stores data and runs the server. Data is stored on servers in the Seoul region of South Korea (asia-northeast3). <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
   <li><strong>Google AdMob:</strong> provides the ads described in section 5.</li>
 </ul>
 <p>The Operator does not sell your information and does not give it to anyone other than the services above, except where required by law.</p>
@@ -167,7 +171,7 @@
 <ul>
   <li>Account information and game records on the server are kept while the account exists.</li>
   <li>Uninstalling the Game does not delete the records on the server right away. Because the account is anonymous, you cannot get back into it after uninstalling.</li>
-  <li><strong>In the Game:</strong> tap <strong>전적 (Records) → 계정 삭제 (Delete account)</strong> in the lobby. Your account, game record and ranking entry are deleted at once, and in matches kept in other players' records your name is replaced with "탈퇴한 이용자" (deleted player). If a match is in progress, you can delete it once the match ends.</li>
+  <li><strong>In the Game:</strong> tap <strong>전적 (Records) → 계정 삭제 (Delete account)</strong> in the lobby. Your account (including any linked Google account details), game record and ranking entry are deleted at once, and in matches kept in other players' records your name is replaced with "탈퇴한 이용자" (deleted player). If a match is in progress, you can delete it once the match ends.</li>
   <li><strong>By email:</strong> if you uninstalled the Game or cannot delete in the Game, email us the <strong>player name</strong> shown in the Game. Within 30 days of confirming it, we delete it the same way.</li>
   <li>Connection logs are kept only as long as needed to run the server and are deleted automatically.</li>
   <li>Retention and deletion of advertising data collected by Google follow Google's Privacy Policy.</li>
